@@ -1,0 +1,140 @@
+        body {
+            margin: 0; padding: 0; background-color: #f4f4f4; color: #333;
+            font-family: Arial, sans-serif;
+        }
+        form table { width: 100%; }
+        section {
+            width: 50%; padding: 20px; margin: 30px auto;
+            background-color: white; border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        td { padding: 10px; }
+        input[type="text"], input[type="number"], select {
+            width: 100%; padding: 8px;
+        }
+        input[type="submit"] {
+            padding: 10px 20px; background-color: #5c87b2;
+            color: white; border: none; border-radius: 4px;
+            cursor: pointer; margin-right: 10px;
+        }
+        table tr th {
+            background-color: purple; color: white; padding: 10px;
+        }
+        #tabsele tr td {
+            padding: 20px; border-radius: 5px; background-color: #EEE;
+        }
+        table {
+            width: 90%; border-collapse: collapse; margin: 20px auto;
+        }
+        input[type="search"] {
+            width: 40%; padding: 10px;
+        }
+        header, footer {
+            background-color: #0d6efd;
+            color: white;
+        }
+        nav a:hover, nav a:focus {
+            text-decoration: underline;
+            color: #dbe9ff;
+        }
+        header h1 {
+            margin: 0;
+            padding: 1rem 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 1.5rem;
+            font-weight: 500;
+        }
+        .layout {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.4);
+            backdrop-filter: blur(3px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            animation: fade 0.4s ease-in ;
+        }
+        @keyframes fade{
+            form{
+                opacity: 0;
+            }
+            to{
+                opacity: 1;
+            }
+        }
+        .mess {
+            background-color: #e74c3c;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 400px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            animation: slideDown 0.3s ease;
+        }
+        .messaj{
+            background-color:rgb(83, 152, 51);
+            color: #ffff;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 400px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            animation: slideDown 0.3s ease;
+        }
+        @keyframes slideDown {
+            form{
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to{
+                opacity: 1;
+                transform:translateY(0px)
+            }
+        }
+        .mess button {
+            margin-top: 20px;
+            background: white;
+            color: #e74c3c;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .messaj button {
+            margin-top: 20px;
+            background: white;
+            color:rgb(78, 179, 35);
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .mess button:hover , .messaj button:hover {
+            background-color: #f5f5f5;
+        }
+        .icon-check{
+            color:white;
+            font-size:70px;
+            animation: zoom 3s ease-in;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+        }
+        @keyframes zoom {
+            0%   { transform: scale(0.3) rotate(-15deg); opacity: 0; }
+            60%  { transform: scale(1.1) deg(3deg); opacity: 1; }
+            80%  { transform: scale(0.95) rotate(-3deg); }
+            100% { transform: scale(1) rotate(0deg); }
+        }

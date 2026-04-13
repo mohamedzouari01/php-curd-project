@@ -1,0 +1,84 @@
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+            color: #212529;
+        }
+
+        /* === En-tête et pied de page === */
+        header{
+            background-color: #0d6efd;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            padding: 1rem 0;
+        }
+
+        /* === Navigation === */
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 1.5rem;
+            font-weight: 500;
+        }
+
+        nav a:hover, nav a:focus {
+            text-decoration: underline;
+            color: #dbe9ff;
+        }
+
+        @media (max-width: 576px) {
+            nav a {
+                display: block;
+                margin: 0.25rem 0;
+            }
+        }
+
+        /* === Contenu principal === */
+        main {
+            flex: 1;
+            padding: 2rem 1rem;
+            max-width: 960px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* === Formulaire === */
+        .formulairecom {
+            width: 100%;
+            padding: 20px;
+            margin: 30px auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        #categoryName,
+        #categoryId {
+            margin-bottom: 15px;
+        }
+
+        /* === Bouton formulaire === */
+        #buttondu,
+        form .btn {
+            min-width: 100px;
+            display: block;
+        }
+
+        /* === Tableau === */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table thead {
+            background-color: #e9ecef;
+        }
+
+        /* === Boutons d'action dans le tableau === */
+        .btn-action {
+            margin-right: 0.5rem;
+        }
